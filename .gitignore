@@ -1,8 +1,5 @@
 node_modules/
-darkstar-bot/node_modules/
-darkstar-web/node_modules/
-darkstar-web/dist/
-darkstar-bot/.env
+dist/
 .env
 *.env
 .DS_Store
